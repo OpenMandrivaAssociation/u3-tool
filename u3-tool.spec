@@ -38,7 +38,7 @@ responsible for any damage to your device.
 
 %prep 
 %setup -q -a 0 
-%patch -p0
+%patch 0 -p0
 
 %build 
 %configure2_5x
